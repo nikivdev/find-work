@@ -72,6 +72,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [ai-jobs.net](https://ai-jobs.net/) - Jobs in AI/ML and Big Data.
 - [infosec-jobs.com](https://infosec-jobs.com/) - Find awesome jobs in Cybersecurity.
 - [Omnes Group](https://www.omnesgroup.com/) - Find awesome programming jobs in various categories
+- [Remoet](https://www.remoet.dev/) - Tech jobs from companies' own careers pages, rechecked daily, with tech stack and remote filters.
 
 ## Find work by technology
 
